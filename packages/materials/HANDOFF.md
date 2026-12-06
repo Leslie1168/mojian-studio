@@ -1,6 +1,6 @@
 # `packages/materials` 交付说明（Antigravity → Codex）
 
-本模块实现小说写作台右侧的离线只读「素材参考栏」，严格按 [01-Antigravity-素材参考栏.md](../../协作/01-Antigravity-素材参考栏.md) 契约开发，可在 `packages/materials/` 内独立构建、测试与内存样稿演示，直接供 Codex 的 Tauri 2 + React + TypeScript 宿主集成。
+本模块实现小说写作台右侧的离线只读「素材参考栏」，严格按素材参考栏接口契约开发，可在 `packages/materials/` 内独立构建、测试与内存样稿演示，直接供 Codex 的 Tauri 2 + React + TypeScript 宿主集成。
 
 ---
 
