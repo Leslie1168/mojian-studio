@@ -108,9 +108,9 @@
 
 ### 下载安装
 
-从 [Releases](https://github.com/Leslie1168/mojian-studio/releases) 下载最新 Windows 安装包：
+从 [Releases](https://github.com/Leslie1168/mojian-studio/releases/tag/v0.1.4) 下载最新 Windows 安装包：
 
-- `墨间写作台_0.1.4_x64-setup.exe`
+- [`mojian-studio_0.1.4_x64-setup.exe`](https://github.com/Leslie1168/mojian-studio/releases/download/v0.1.4/mojian-studio_0.1.4_x64-setup.exe)
 - SHA-256：`BC35C243C33279C60DA85A8AA270BDB54C2C8931AE44D1D21877FF013D60D12B`
 
 安装包为当前用户安装，不需要管理员权限。安装后从桌面快捷方式或开始菜单启动。
