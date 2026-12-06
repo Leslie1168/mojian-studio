@@ -1,0 +1,18 @@
+[package]
+name = "mojian-studio"
+version = "0.1.4"
+edition = "2021"
+build = "build.rs"
+
+[build-dependencies]
+tauri-build = { version = "=2.5.5", features = [] }
+
+[dependencies]
+serde_json = "1"
+tauri = { version = "=2.10.2", features = [] }
+tauri-plugin-dialog = "=2.6.0"
+tauri-plugin-single-instance = "=2.4.0"
+serde = { version = "1", features = ["derive"] }
+tempfile = "3"
+sha2 = "0.10"
+
